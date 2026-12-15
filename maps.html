@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar & Maps — SkyPulse Weather</title>
+<meta name="description" content="Animated precipitation radar, cloud, temperature and wind layers with live city conditions.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌤️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+  <a class="logo" href="index.html"><span class="mark">🌤️</span><span>SkyPulse<small>Weather, clearly</small></span></a>
+  <nav class="main"><a href="index.html" class="">Today</a><a href="forecast.html" class="">14-Day Forecast</a><a href="cities.html" class="">Places</a><a href="maps.html" class="active">Radar & Maps</a><a href="alerts.html" class="">Alerts</a><a href="about.html" class="">About</a><a href="faq.html" class="">FAQ</a><a href="contact.html" class="">Contact</a><span id="auth-nav" style="display:contents"></span></nav>
+  <div class="nav-tools"><button class="unit-btn" id="unit-btn" title="Switch temperature unit">°C ⇄</button><button class="icon-btn" id="theme-btn" title="Switch theme">☀️ Light</button></div>
+</div></header>
+<main class="wrap">
+
+<section class="hero"><h1>Radar &amp; <span class="hl">weather maps</span></h1>
+<p class="lead">Watch rain cells drift, cloud decks build and wind streams bend around the Bay of Bengal. Switch layers, pause the loop, and tap any city dot for its conditions.</p>
+<div class="chips" id="layer-chips" style="margin-top:4px">
+  <button class="chip on" data-layer="rain">🌧️ Precipitation</button>
+  <button class="chip" data-layer="cloud">☁️ Cloud cover</button>
+  <button class="chip" data-layer="temp">🌡️ Temperature</button>
+  <button class="chip" data-layer="wind">🌬️ Wind flow</button>
+  <button class="chip" id="radar-play">⏸ Pause loop</button>
+</div></section>
+<section class="block" style="padding-top:0">
+  <div class="map-wrap"><canvas id="radar" width="1100" height="480"></canvas></div>
+  <div class="map-legend"><span><i style="background:#2ec4b6"></i>Light rain</span><span><i style="background:#ffb703"></i>Moderate</span><span><i style="background:#ef476f"></i>Heavy cells</span><span><i style="background:#ffb703;border-radius:50%"></i>City — tap for conditions</span></div>
+  <p class="muted" id="map-note" style="margin-top:10px">Green is light rain, yellow moderate, red the heaviest cells. Tap a city dot for its current conditions.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:20px;align-items:start">
+    <div class="card" id="map-city"><h3>📍 Pick a city on the map</h3><p class="muted">Tap any amber dot — from Rangpur to Sydney — and its live conditions, rain chance and air quality will appear here, with a shortcut to the full forecast.</p></div>
+    <div class="card"><h3>🛰️ How to read this radar</h3>
+      <p class="muted">Each frame is a sweep of the last two hours. Cells that grow and redden between frames are intensifying; cells that shrink and fade are raining themselves out. Movement follows the mid-level wind — in winter that usually means a slow drift from the north-west, while monsoon cells race in from the Bay.</p>
+      <p style="margin-top:12px"><a class="btn small ghost" href="alerts.html">Check active alerts</a></p></div>
+  </div>
+</section>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="logo" href="index.html"><span class="mark">🌤️</span><span>SkyPulse<small>Weather, clearly</small></span></a>
+      <p class="muted" style="margin-top:14px;max-width:320px">Hyperlocal forecasts, radar and severe-weather alerts for Bangladesh and the world — written by forecasters, updated around the clock.</p>
+      <form id="newsletter-form" style="margin-top:16px;display:flex;gap:8px;max-width:360px">
+        <input id="nl-email" type="email" placeholder="Email for the 7:00 briefing" aria-label="Email for morning briefing" style="flex:1;padding:11px 15px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--text)">
+        <button class="btn small" type="submit">Join</button></form></div>
+    <div><h4>Forecasts</h4><a href="index.html">Today</a><a href="forecast.html">14-day outlook</a><a href="cities.html">All places</a><a href="maps.html">Radar &amp; maps</a></div>
+    <div><h4>Stay safe</h4><a href="alerts.html">Active alerts</a><a href="alerts.html#subscribe">Alert subscriptions</a><a href="faq.html">Weather FAQ</a><a href="about.html">How we forecast</a></div>
+    <div><h4>Company</h4><a href="about.html">About SkyPulse</a><a href="contact.html">Contact us</a><a href="login.html">Log in</a><a href="signup.html">Create account</a></div>
+  </div>
+  <div class="foot-bar"><span>© <span id="year">2026</span> SkyPulse Weather Ltd. · Dhaka, Bangladesh</span><span>Forecasts refresh every 15 minutes · Alerts verified by duty forecasters</span></div>
+</div></footer>
+<div id="toast" role="status"></div>
+<div class="modal-bg"><div class="modal" id="modal-body"></div></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

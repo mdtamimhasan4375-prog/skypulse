@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — SkyPulse Weather</title>
+<meta name="description" content="Reach the SkyPulse forecast desk, partnerships team or press office.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌤️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+  <a class="logo" href="index.html"><span class="mark">🌤️</span><span>SkyPulse<small>Weather, clearly</small></span></a>
+  <nav class="main"><a href="index.html" class="">Today</a><a href="forecast.html" class="">14-Day Forecast</a><a href="cities.html" class="">Places</a><a href="maps.html" class="">Radar & Maps</a><a href="alerts.html" class="">Alerts</a><a href="about.html" class="">About</a><a href="faq.html" class="">FAQ</a><a href="contact.html" class="active">Contact</a><span id="auth-nav" style="display:contents"></span></nav>
+  <div class="nav-tools"><button class="unit-btn" id="unit-btn" title="Switch temperature unit">°C ⇄</button><button class="icon-btn" id="theme-btn" title="Switch theme">☀️ Light</button></div>
+</div></header>
+<main class="wrap">
+
+<section class="hero"><h1>Talk to <span class="hl">SkyPulse</span></h1>
+<p class="lead">Spotted weather we missed? Planning an event around the forecast? Building something with our data? Write to us — a person replies within one working day.</p></section>
+<section class="block" style="padding-top:0"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr));align-items:start">
+  <div class="card"><h2>✉️ Send a message</h2>
+    <form id="contact-form">
+      <div class="field"><label for="ct-name">Your name</label><input id="ct-name" type="text" placeholder="e.g. Farhana Rahman"><div class="err"></div></div>
+      <div class="field"><label for="ct-email">Email address</label><input id="ct-email" type="email" placeholder="you@example.com"><div class="err"></div></div>
+      <div class="field"><label for="ct-topic">Topic</label><select id="ct-topic">
+        <option>Forecast question</option><option>Report local weather</option><option>Alert subscription help</option>
+        <option>Data &amp; API partnerships</option><option>Press &amp; media</option><option>Something else</option></select></div>
+      <div class="field"><label for="ct-msg">Message</label><textarea id="ct-msg" rows="5" placeholder="Tell us what you saw, or what you need…"></textarea><div class="err"></div></div>
+      <button class="btn" type="submit">Send message</button>
+    </form></div>
+  <div>
+    <div class="card" style="margin-bottom:18px"><h3>🏢 Forecast desk</h3>
+      <p class="muted">SkyPulse Weather Ltd.<br>Level 7, Gulshan Avenue<br>Dhaka 1212, Bangladesh</p>
+      <p style="margin-top:12px">📧 desk@skypulse.example<br>📞 +880 2-9612-3456<br>🕐 Duty forecaster, 24 hours</p></div>
+    <div class="card"><img src="images/1118873.jpg" alt="Storm cloud at sunset" style="border-radius:14px;height:190px;width:100%;object-fit:cover;margin-bottom:14px">
+      <h3>📸 Share your sky</h3><p class="muted">Reader photos help us verify conditions on the ground. Send yours with the place and time — the best are featured on our About page each week.</p></div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="logo" href="index.html"><span class="mark">🌤️</span><span>SkyPulse<small>Weather, clearly</small></span></a>
+      <p class="muted" style="margin-top:14px;max-width:320px">Hyperlocal forecasts, radar and severe-weather alerts for Bangladesh and the world — written by forecasters, updated around the clock.</p>
+      <form id="newsletter-form" style="margin-top:16px;display:flex;gap:8px;max-width:360px">
+        <input id="nl-email" type="email" placeholder="Email for the 7:00 briefing" aria-label="Email for morning briefing" style="flex:1;padding:11px 15px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--text)">
+        <button class="btn small" type="submit">Join</button></form></div>
+    <div><h4>Forecasts</h4><a href="index.html">Today</a><a href="forecast.html">14-day outlook</a><a href="cities.html">All places</a><a href="maps.html">Radar &amp; maps</a></div>
+    <div><h4>Stay safe</h4><a href="alerts.html">Active alerts</a><a href="alerts.html#subscribe">Alert subscriptions</a><a href="faq.html">Weather FAQ</a><a href="about.html">How we forecast</a></div>
+    <div><h4>Company</h4><a href="about.html">About SkyPulse</a><a href="contact.html">Contact us</a><a href="login.html">Log in</a><a href="signup.html">Create account</a></div>
+  </div>
+  <div class="foot-bar"><span>© <span id="year">2026</span> SkyPulse Weather Ltd. · Dhaka, Bangladesh</span><span>Forecasts refresh every 15 minutes · Alerts verified by duty forecasters</span></div>
+</div></footer>
+<div id="toast" role="status"></div>
+<div class="modal-bg"><div class="modal" id="modal-body"></div></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

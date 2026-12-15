@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in — SkyPulse Weather</title>
+<meta name="description" content="Your SkyPulse account — saved places, alerts and a personalised morning briefing.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌤️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+  <a class="logo" href="index.html"><span class="mark">🌤️</span><span>SkyPulse<small>Weather, clearly</small></span></a>
+  <nav class="main"><a href="index.html" class="">Today</a><a href="forecast.html" class="">14-Day Forecast</a><a href="cities.html" class="">Places</a><a href="maps.html" class="">Radar & Maps</a><a href="alerts.html" class="">Alerts</a><a href="about.html" class="">About</a><a href="faq.html" class="">FAQ</a><a href="contact.html" class="">Contact</a><span id="auth-nav" style="display:contents"></span></nav>
+  <div class="nav-tools"><button class="unit-btn" id="unit-btn" title="Switch temperature unit">°C ⇄</button><button class="icon-btn" id="theme-btn" title="Switch theme">☀️ Light</button></div>
+</div></header>
+<main class="wrap">
+
+<section class="auth-box"><div class="card" style="padding:34px">
+  <div style="text-align:center;margin-bottom:20px"><div style="font-size:2.6rem">🌤️</div>
+  <h1 style="font-size:1.7rem">Welcome back</h1><p class="muted">Log in for your saved places and morning briefing.</p></div>
+  <form id="login-form">
+    <div class="field"><label for="li-email">Email address</label><input id="li-email" type="email" placeholder="you@example.com"><div class="err"></div></div>
+    <div class="field"><label for="li-pw">Password</label><input id="li-pw" type="password" placeholder="Your password"><div class="err"></div></div>
+    <button class="btn" type="submit" style="width:100%;justify-content:center">Log in</button>
+  </form>
+  <p class="muted" style="text-align:center;margin-top:16px"><a href="forgot.html" style="color:var(--accent2);font-weight:700">Forgot your password?</a></p>
+  <p class="muted" style="text-align:center;margin-top:8px">New to SkyPulse? <a href="signup.html" style="color:var(--accent2);font-weight:700">Create a free account</a></p>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="logo" href="index.html"><span class="mark">🌤️</span><span>SkyPulse<small>Weather, clearly</small></span></a>
+      <p class="muted" style="margin-top:14px;max-width:320px">Hyperlocal forecasts, radar and severe-weather alerts for Bangladesh and the world — written by forecasters, updated around the clock.</p>
+      <form id="newsletter-form" style="margin-top:16px;display:flex;gap:8px;max-width:360px">
+        <input id="nl-email" type="email" placeholder="Email for the 7:00 briefing" aria-label="Email for morning briefing" style="flex:1;padding:11px 15px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--text)">
+        <button class="btn small" type="submit">Join</button></form></div>
+    <div><h4>Forecasts</h4><a href="index.html">Today</a><a href="forecast.html">14-day outlook</a><a href="cities.html">All places</a><a href="maps.html">Radar &amp; maps</a></div>
+    <div><h4>Stay safe</h4><a href="alerts.html">Active alerts</a><a href="alerts.html#subscribe">Alert subscriptions</a><a href="faq.html">Weather FAQ</a><a href="about.html">How we forecast</a></div>
+    <div><h4>Company</h4><a href="about.html">About SkyPulse</a><a href="contact.html">Contact us</a><a href="login.html">Log in</a><a href="signup.html">Create account</a></div>
+  </div>
+  <div class="foot-bar"><span>© <span id="year">2026</span> SkyPulse Weather Ltd. · Dhaka, Bangladesh</span><span>Forecasts refresh every 15 minutes · Alerts verified by duty forecasters</span></div>
+</div></footer>
+<div id="toast" role="status"></div>
+<div class="modal-bg"><div class="modal" id="modal-body"></div></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

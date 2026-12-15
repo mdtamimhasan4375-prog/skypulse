@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About SkyPulse — SkyPulse Weather</title>
+<meta name="description" content="Who we are, how our forecasts are made, and the numbers behind SkyPulse Weather.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌤️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+  <a class="logo" href="index.html"><span class="mark">🌤️</span><span>SkyPulse<small>Weather, clearly</small></span></a>
+  <nav class="main"><a href="index.html" class="">Today</a><a href="forecast.html" class="">14-Day Forecast</a><a href="cities.html" class="">Places</a><a href="maps.html" class="">Radar & Maps</a><a href="alerts.html" class="">Alerts</a><a href="about.html" class="active">About</a><a href="faq.html" class="">FAQ</a><a href="contact.html" class="">Contact</a><span id="auth-nav" style="display:contents"></span></nav>
+  <div class="nav-tools"><button class="unit-btn" id="unit-btn" title="Switch temperature unit">°C ⇄</button><button class="icon-btn" id="theme-btn" title="Switch theme">☀️ Light</button></div>
+</div></header>
+<main class="wrap">
+
+<section class="hero"><h1>Forecasts written by <span class="hl">people who look up</span></h1>
+<p class="lead">SkyPulse began in Dhaka in 2021 with a simple frustration: global weather apps treated Bangladesh as an afterthought. Today our forecast desk blends satellite imagery, radar, river gauges and 140 surface stations into guidance written for the streets, fields and coasts our readers actually live on.</p></section>
+<section class="block" style="padding-top:0"><div class="stats">
+  <div class="card"><div class="num">2.4M</div><p class="muted">monthly readers</p></div>
+  <div class="card"><div class="num">140</div><p class="muted">surface stations</p></div>
+  <div class="card"><div class="num">15 min</div><p class="muted">forecast refresh cycle</p></div>
+  <div class="card"><div class="num">91%</div><p class="muted">rain/no-rain accuracy, 24 h</p></div>
+</div></section>
+<section class="block"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start">
+  <div class="card"><h3>🛰️ How a forecast is made</h3><p class="muted">Every cycle starts with fresh satellite and radar frames. Numerical models propose a future; our forecasters then correct it against what the atmosphere is actually doing — fog banks over the Jamuna, sea-breeze timing in Chattogram, the heat island over Dhaka. What you read is the model, edited by experience.</p></div>
+  <div class="card"><h3>⚠ Alerts with a human signature</h3><p class="muted">Automated thresholds flag danger, but no warning publishes until a duty forecaster signs it. That is why our alerts say <em>where</em> and <em>when</em> in plain language, and why we would rather be five minutes later and right than instant and vague.</p></div>
+  <div class="card"><h3>🌱 Built for Bangladesh first</h3><p class="muted">Monsoon onset, nor'westers, winter fog, cyclone landfall, haor flash floods — our calendar is the local one. Farmers, ferry operators, rickshaw pullers and school principals all read the same briefing, written so each can act on it.</p></div>
+</div></section>
+<section class="block"><div class="sec-head"><h2>📸 The skies we watch</h2><span class="muted">From our community photo desk</span></div>
+<div class="gallery">
+  <figure><img src="images/1162251.jpg" alt="Lightning over a city skyline"><figcaption>Lightning over the city</figcaption></figure>
+  <figure><img src="images/844297.jpg" alt="Pink sunset clouds"><figcaption>Winter sunset, west sky</figcaption></figure>
+  <figure><img src="images/1463530.jpg" alt="Rain on green leaves"><figcaption>Monsoon rain on new leaves</figcaption></figure>
+  <figure><img src="images/209831.jpg" alt="Towering storm clouds"><figcaption>Nor'wester building</figcaption></figure>
+  <figure><img src="images/268941.jpg" alt="Colourful umbrellas from above"><figcaption>Umbrella season</figcaption></figure>
+  <figure><img src="images/110854.jpg" alt="Milky Way in a clear night sky"><figcaption>Clear December night</figcaption></figure>
+</div></section>
+<section class="block"><div class="card" style="text-align:center;padding:44px 26px">
+  <h2>Your sky, in your inbox at 7:00</h2>
+  <p class="muted" style="max-width:520px;margin:10px auto 20px">Create a free account, save your places, and start every morning knowing exactly what to wear, carry and plan around.</p>
+  <a class="btn" href="signup.html">Create free account</a> <a class="btn ghost" href="contact.html">Talk to the forecast desk</a>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="logo" href="index.html"><span class="mark">🌤️</span><span>SkyPulse<small>Weather, clearly</small></span></a>
+      <p class="muted" style="margin-top:14px;max-width:320px">Hyperlocal forecasts, radar and severe-weather alerts for Bangladesh and the world — written by forecasters, updated around the clock.</p>
+      <form id="newsletter-form" style="margin-top:16px;display:flex;gap:8px;max-width:360px">
+        <input id="nl-email" type="email" placeholder="Email for the 7:00 briefing" aria-label="Email for morning briefing" style="flex:1;padding:11px 15px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--text)">
+        <button class="btn small" type="submit">Join</button></form></div>
+    <div><h4>Forecasts</h4><a href="index.html">Today</a><a href="forecast.html">14-day outlook</a><a href="cities.html">All places</a><a href="maps.html">Radar &amp; maps</a></div>
+    <div><h4>Stay safe</h4><a href="alerts.html">Active alerts</a><a href="alerts.html#subscribe">Alert subscriptions</a><a href="faq.html">Weather FAQ</a><a href="about.html">How we forecast</a></div>
+    <div><h4>Company</h4><a href="about.html">About SkyPulse</a><a href="contact.html">Contact us</a><a href="login.html">Log in</a><a href="signup.html">Create account</a></div>
+  </div>
+  <div class="foot-bar"><span>© <span id="year">2026</span> SkyPulse Weather Ltd. · Dhaka, Bangladesh</span><span>Forecasts refresh every 15 minutes · Alerts verified by duty forecasters</span></div>
+</div></footer>
+<div id="toast" role="status"></div>
+<div class="modal-bg"><div class="modal" id="modal-body"></div></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

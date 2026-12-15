@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — SkyPulse Weather</title>
+<meta name="description" content="Answers about forecast accuracy, rain chances, alerts and your SkyPulse account.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌤️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+  <a class="logo" href="index.html"><span class="mark">🌤️</span><span>SkyPulse<small>Weather, clearly</small></span></a>
+  <nav class="main"><a href="index.html" class="">Today</a><a href="forecast.html" class="">14-Day Forecast</a><a href="cities.html" class="">Places</a><a href="maps.html" class="">Radar & Maps</a><a href="alerts.html" class="">Alerts</a><a href="about.html" class="">About</a><a href="faq.html" class="active">FAQ</a><a href="contact.html" class="">Contact</a><span id="auth-nav" style="display:contents"></span></nav>
+  <div class="nav-tools"><button class="unit-btn" id="unit-btn" title="Switch temperature unit">°C ⇄</button><button class="icon-btn" id="theme-btn" title="Switch theme">☀️ Light</button></div>
+</div></header>
+<main class="wrap">
+
+<section class="hero"><h1>Questions, <span class="hl">answered</span></h1>
+<p class="lead">Everything readers ask our forecast desk most — from rain percentages to lightning safety.</p></section>
+<section class="block" style="padding-top:0;max-width:820px"><div class="faq-item"><button type="button">How often are forecasts updated?<span>＋</span></button><div class="ans">Current conditions refresh every 15 minutes, hourly forecasts every hour, and the 14-day outlook four times a day — after each major model cycle. Severe-weather alerts publish the moment a duty forecaster signs them, at any hour.</div></div><div class="faq-item"><button type="button">What does a 40% chance of rain actually mean?<span>＋</span></button><div class="ans">It means that on days with an atmosphere like today's, rain falls at a given point in the forecast area about four times out of ten. It is a probability, not a promise that 40% of the day will be wet — our hourly strip shows when that risk is concentrated.</div></div><div class="faq-item"><button type="button">Why does Dhaka feel hotter than the temperature says?<span>＋</span></button><div class="ans">Humidity. When the air is saturated, sweat evaporates slowly and your body cools less efficiently. That is why every SkyPulse forecast shows a 'feels like' temperature alongside the measured one — in monsoon months the gap can reach 6–8 degrees.</div></div><div class="faq-item"><button type="button">How accurate is the 14-day outlook?<span>＋</span></button><div class="ans">Days one to five are typically accurate within a degree or two. Beyond day ten, read the outlook as a trend — warming or cooling, wetter or drier — rather than exact values. We label confidence honestly instead of pretending otherwise.</div></div><div class="faq-item"><button type="button">Can I get alerts for more than one place?<span>＋</span></button><div class="ans">Yes. Subscribe separately for each place you care about — home, your parents' village, a travel destination — and choose different alert types for each. Manage or remove them any time from the alerts page or your dashboard.</div></div><div class="faq-item"><button type="button">Is SkyPulse free?<span>＋</span></button><div class="ans">Yes. Forecasts, radar, alerts and accounts are free. We are supported by the morning-briefing newsletter and partnerships with agricultural and logistics organisations that rely on our data.</div></div><div class="faq-item"><button type="button">What should I do during a lightning warning?<span>＋</span></button><div class="ans">Get indoors or into a hard-topped vehicle, stay away from water, trees and metal structures, and wait 30 minutes after the last thunder before going back out. If you can hear thunder, you are close enough to be struck.</div></div>
+<div class="card" style="margin-top:22px;text-align:center;padding:34px"><h3>Still curious?</h3>
+<p class="muted" style="margin:8px 0 16px">Our forecasters answer reader questions every working day.</p>
+<a class="btn" href="contact.html">Ask the forecast desk</a></div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="logo" href="index.html"><span class="mark">🌤️</span><span>SkyPulse<small>Weather, clearly</small></span></a>
+      <p class="muted" style="margin-top:14px;max-width:320px">Hyperlocal forecasts, radar and severe-weather alerts for Bangladesh and the world — written by forecasters, updated around the clock.</p>
+      <form id="newsletter-form" style="margin-top:16px;display:flex;gap:8px;max-width:360px">
+        <input id="nl-email" type="email" placeholder="Email for the 7:00 briefing" aria-label="Email for morning briefing" style="flex:1;padding:11px 15px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--text)">
+        <button class="btn small" type="submit">Join</button></form></div>
+    <div><h4>Forecasts</h4><a href="index.html">Today</a><a href="forecast.html">14-day outlook</a><a href="cities.html">All places</a><a href="maps.html">Radar &amp; maps</a></div>
+    <div><h4>Stay safe</h4><a href="alerts.html">Active alerts</a><a href="alerts.html#subscribe">Alert subscriptions</a><a href="faq.html">Weather FAQ</a><a href="about.html">How we forecast</a></div>
+    <div><h4>Company</h4><a href="about.html">About SkyPulse</a><a href="contact.html">Contact us</a><a href="login.html">Log in</a><a href="signup.html">Create account</a></div>
+  </div>
+  <div class="foot-bar"><span>© <span id="year">2026</span> SkyPulse Weather Ltd. · Dhaka, Bangladesh</span><span>Forecasts refresh every 15 minutes · Alerts verified by duty forecasters</span></div>
+</div></footer>
+<div id="toast" role="status"></div>
+<div class="modal-bg"><div class="modal" id="modal-body"></div></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
